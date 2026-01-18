@@ -1,1 +1,51 @@
-/*  your css code here. If applicable */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.container {
+  margin-top: 40px;
+}
+
+.input-row {
+  margin: 10px;
+}
+
+input {
+  padding: 6px;
+  width: 200px;
+}
+
+button {
+  padding: 10px 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+.message {
+  margin: 20px 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.board {
+  width: 300px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.cell {
+  height: 100px;
+  background: pink;
+  border: 2px solid black;
+  font-size: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
